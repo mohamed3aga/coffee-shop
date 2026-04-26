@@ -1,0 +1,154 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    color: aliceblue;
+  
+
+}
+
+
+
+body{
+    background-image: url(./394282.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+}
+
+header{background-color: rgb(126, 95, 60);
+display: flex;
+width: 100%;
+flex-wrap: wrap;
+overflow: auto;
+
+min-height: 45px;
+align-items: center;
+justify-content: space-between;
+position: relative;}
+
+
+.logo-h1{display: flex;
+align-items: center;
+justify-content: left;
+gap: 30px;
+padding-left: 10px;}
+
+.div-nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+
+
+img{width: 60px;}
+
+
+h1 , h2{text-transform: capitalize;
+        font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+
+
+li{list-style-type: none;}
+
+.div-nav li a{color: white;
+text-decoration: none;
+text-transform: uppercase;
+margin: 10px;
+display: inline-block;
+padding: 10px;
+border-radius: 5px;
+
+}
+
+
+
+
+
+.active{
+background-color: blueviolet;}
+
+
+
+.div-nav li a:hover{color: black;}
+
+
+@media  (max-width: 400px) {.div-nav{
+    display: block;
+    align-items: center;
+    text-align: center;
+    
+
+   
+    gap: 30px;
+}
+.div-contain{text-align: center;
+
+align-items: center;
+margin: 0 auto;}
+    
+}
+.div-grid{display: grid;
+grid-template-columns: auto auto;}
+
+.grid1{background-image: url(coffee.avif);
+    background-position: center;
+    background-repeat: no-repeat;
+ background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+border: 1px solid black;
+max-width: 50vd;
+height:50vh;
+padding: 40px 20px;}
+p::first-letter{color: rgb(244, 103, 2);
+font-size: 2em;}
+
+
+
+.grid2{background-image: url(../what-is-a-cappuccino.jpg);
+   background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+border: 1px solid black;
+max-width: 50vd;
+height:50vh;
+padding: 40px 20px;}
+p::first-letter{color: rgb(244, 103, 2);
+font-size: 2em;}
+
+
+
+
+.grid3{background-image: url(../Costa-Coffee-Drinks-Menu.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+border: 1px solid black;
+max-width: 50vd;
+height:50vh;
+padding: 40px 20px;}
+p::first-letter{color: rgb(244, 103, 2);
+font-size: 2em;}
+
+
+
+.grid4{background-image: url(../o-BEST-COFFEE-DRINKS-facebook.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+border: 1px solid black;
+max-width: 50vd;
+height:50vh;
+padding: 40px 20px;}
+p::first-letter{color: rgb(244, 103, 2);
+font-size: 2em;
+}
